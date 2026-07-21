@@ -1,0 +1,830 @@
+.task-card{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 15px 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+
+.task-card:hover{
+    transform: translateY(-5px);
+}
+
+
+.task-card h3{
+    margin-bottom: 10px;
+}
+
+
+.task-card button{
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+#goalList,
+#habitList{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+.task-card{
+    width:280px;
+}
+/* ===== GLOBAL ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background:#0b1020;
+    color:white;
+}
+
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+    background:rgba(11,16,32,0.8);
+    backdrop-filter:blur(10px);
+    padding:15px 40px;
+}
+
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+    color:#8b5cf6;
+}
+
+
+/* ===== HERO ===== */
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px;
+}
+
+
+.hero h1{
+    font-size:60px;
+    font-weight:800;
+}
+
+
+.hero span{
+    color:#8b5cf6;
+}
+
+
+.hero p{
+    color:#b7bdd3;
+    font-size:18px;
+    margin:20px 0;
+}
+
+
+/* ===== BUTTONS ===== */
+
+button{
+    background:#8b5cf6;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(139,92,246,.4);
+}
+
+
+/* ===== DASHBOARD ===== */
+
+.dashboard{
+    padding:50px;
+}
+
+
+.dashboard h2{
+    margin-bottom:25px;
+    color:#ffffff;
+}
+
+
+/* ===== INPUTS ===== */
+
+input{
+    background:#161d35;
+    border:1px solid #303955;
+    padding:15px;
+    border-radius:12px;
+    color:white;
+    outline:none;
+}
+
+
+input:focus{
+    border-color:#8b5cf6;
+}
+
+
+/* ===== CARDS ===== */
+
+#goalList,
+#habitList{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+
+.task-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:20px;
+    width:280px;
+    transition:.3s;
+}
+
+
+.task-card:hover{
+    transform:translateY(-8px);
+    border-color:#8b5cf6;
+}
+
+
+.task-card h3{
+    margin-bottom:15px;
+}
+
+
+.task-card p{
+    color:#c7cce0;
+    margin:8px 0;
+}
+
+
+/* ===== PROGRESS ===== */
+
+.progressdashboard{
+    margin:40px 0;
+    padding:30px;
+    background:#161d35;
+    border-radius:20px;
+}
+
+
+#progressText{
+    font-size:22px;
+    color:#8b5cf6;
+}
+
+
+/* ===== MOTIVATION ===== */
+
+.motivation{
+    text-align:center;
+    padding:50px;
+    background:#11182d;
+    margin-top:40px;
+}
+
+
+#quote{
+    font-size:22px;
+    color:#cbd5e1;
+    margin:20px;
+}
+
+
+/* ===== FOOTER ===== */
+
+footer{
+    text-align:center;
+    padding:25px;
+    color:#94a3b8;
+}
+
+
+/* ===== MOBILE ===== */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:40px;
+    }
+
+
+    .dashboard{
+        padding:20px;
+    }
+
+
+    #goalList,
+    #habitList{
+        justify-content:center;
+    }
+
+
+    .task-card{
+        width:100%;
+    }
+
+}
+/* ===== NAVBAR ===== */
+
+.navbar{
+    background: rgba(11,16,32,0.85);
+    backdrop-filter: blur(12px);
+    padding: 18px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+
+/* Logo */
+
+.navbar-brand{
+    color:#8b5cf6 !important;
+    font-size:30px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+
+/* Nav Links */
+
+.navbar-nav .nav-link{
+    color:#cbd5e1 !important;
+    font-size:16px;
+    font-weight:500;
+    margin-left:25px;
+    transition:.3s;
+}
+
+
+.navbar-nav .nav-link:hover{
+    color:#8b5cf6 !important;
+    transform:translateY(-2px);
+}
+
+
+/* Active link */
+
+.navbar-nav .nav-link.active{
+    color:#8b5cf6 !important;
+}
+
+
+/* Toggle button (mobile) */
+
+.navbar-toggler{
+    border:1px solid #8b5cf6;
+}
+
+
+.navbar-toggler-icon{
+    filter:invert(1);
+}
+.navbar-brand::after{
+    content:"";
+    display:block;
+    height:3px;
+    width:35px;
+    background:#8b5cf6;
+    border-radius:10px;
+}
+/* NAVBAR */
+
+nav.navbar{
+    background: #0b1020 !important;
+    padding: 18px 40px;
+    position: sticky;
+    top:0;
+    z-index:1000;
+}
+
+
+.navbar .navbar-brand{
+    color:#8b5cf6 !important;
+    font-size:30px;
+    font-weight:800;
+}
+
+
+.navbar .nav-link{
+    color:#cbd5e1 !important;
+    margin-left:20px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+
+.navbar .nav-link:hover{
+    color:#8b5cf6 !important;
+}
+
+
+.navbar-toggler{
+    border-color:#8b5cf6 !important;
+}
+/* ===== EVOLVE NAVBAR ===== */
+
+#navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:rgba(11,16,32,0.85);
+    backdrop-filter:blur(12px);
+
+    padding:20px 50px;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+
+/* Logo */
+
+#navbar h2{
+    color:#8b5cf6;
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+
+/* Links */
+
+#navbar a{
+    text-decoration:none;
+    color:#cbd5e1;
+
+    margin-left:30px;
+
+    font-size:17px;
+    font-weight:500;
+
+    transition:0.3s;
+}
+
+
+#navbar a:hover{
+    color:#8b5cf6;
+}
+/* ===== HERO ===== */
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+
+    background:
+    radial-gradient(circle at top,#1e1b4b,#0b1020 60%);
+
+    padding:50px 20px;
+}
+
+
+.hero h1{
+    font-size:80px;
+    font-weight:800;
+    letter-spacing:4px;
+    color:white;
+}
+
+
+.hero h1::after{
+    content:"";
+    display:block;
+    width:80px;
+    height:5px;
+    background:#8b5cf6;
+    margin:15px auto;
+    border-radius:20px;
+}
+
+
+.hero p{
+    color:#cbd5e1;
+    font-size:20px;
+    margin:20px 0 35px;
+}
+
+
+.hero button{
+    background:#8b5cf6;
+    color:white;
+    border:none;
+    padding:14px 35px;
+    border-radius:30px;
+    font-size:17px;
+    transition:.3s;
+}
+
+
+.hero button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(139,92,246,.5);
+}
+/* ===== DASHBOARD ===== */
+
+.dashboard{
+    padding:60px 50px;
+    background:#0b1020;
+}
+
+
+.dashboard h2{
+    color:white;
+    margin-bottom:20px;
+}
+
+
+/* Goal + Habit input sections */
+
+.addgoal,
+.addhabit{
+    background:rgba(255,255,255,0.06);
+    backdrop-filter:blur(15px);
+
+    padding:30px;
+    border-radius:20px;
+
+    margin-bottom:30px;
+
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+
+input{
+    width:70%;
+
+    background:#161d35;
+    color:white;
+
+    border:1px solid #303955;
+
+    padding:14px;
+    border-radius:12px;
+
+    outline:none;
+}
+
+
+input:focus{
+    border-color:#8b5cf6;
+}
+
+
+button{
+    background:#8b5cf6;
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+
+button:hover{
+    transform:translateY(-3px);
+}
+/* ===== TASK CARDS ===== */
+
+#goalContainer,
+#habitContainer{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+
+}
+
+
+.task-card{
+
+    background:rgba(255,255,255,0.08);
+
+    padding:25px;
+
+    width:280px;
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    transition:.3s;
+}
+
+
+.task-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#8b5cf6;
+
+}
+/* ===== PROGRESS DASHBOARD ===== */
+
+.progressdashboard{
+
+    margin-top:40px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    padding:35px;
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,0.1);
+
+}
+
+
+.progressdashboard h2{
+
+    color:white;
+
+    margin-bottom:15px;
+
+}
+
+
+#progressText{
+
+    color:#8b5cf6;
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+/* ===== MOTIVATION ===== */
+
+.motivation{
+
+    padding:70px 20px;
+
+    text-align:center;
+
+    background:
+
+    radial-gradient(circle,#1e1b4b,#0b1020);
+
+}
+
+
+.motivation h2{
+
+    color:white;
+
+    font-size:35px;
+
+}
+
+
+#quote{
+
+    color:#cbd5e1;
+
+    font-size:20px;
+
+    margin:25px auto;
+
+    max-width:600px;
+
+}
+/* ===== FOOTER ===== */
+
+.footer{
+
+    padding:25px;
+
+    text-align:center;
+
+    background:#070b16;
+
+    color:#94a3b8;
+
+}
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+    #navbar{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        padding:20px;
+
+    }
+
+
+    #navbar div{
+
+        display:flex;
+
+        gap:15px;
+
+    }
+
+
+    #navbar a{
+
+        margin-left:0;
+
+        font-size:14px;
+
+    }
+
+
+    .hero h1{
+
+        font-size:45px;
+
+    }
+
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+
+    .dashboard{
+
+        padding:30px 20px;
+
+    }
+
+
+    input{
+
+        width:100%;
+
+        margin-bottom:15px;
+
+    }
+
+
+    .addgoal button,
+    .addhabit button{
+
+        width:100%;
+
+    }
+
+
+    #goalContainer,
+    #habitContainer{
+
+        justify-content:center;
+
+    }
+
+
+    .task-card{
+
+        width:100%;
+
+    }
+
+
+    .motivation h2{
+
+        font-size:28px;
+
+    }
+
+}
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+    #navbar{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        padding:20px;
+
+    }
+
+
+    #navbar div{
+
+        display:flex;
+
+        gap:15px;
+
+    }
+
+
+    #navbar a{
+
+        margin-left:0;
+
+        font-size:14px;
+
+    }
+
+
+    .hero h1{
+
+        font-size:45px;
+
+    }
+
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+
+    .dashboard{
+
+        padding:30px 20px;
+
+    }
+
+
+    input{
+
+        width:100%;
+
+        margin-bottom:15px;
+
+    }
+
+
+    .addgoal button,
+    .addhabit button{
+
+        width:100%;
+
+    }
+
+
+    #goalContainer,
+    #habitContainer{
+
+        justify-content:center;
+
+    }
+
+
+    .task-card{
+
+        width:100%;
+
+    }
+
+
+    .motivation h2{
+
+        font-size:28px;
+
+    }
+
+}
